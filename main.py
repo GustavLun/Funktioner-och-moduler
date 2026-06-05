@@ -1,0 +1,105 @@
+# def add(x, y):
+#     return x + y
+# result = add(1, 1)
+# print(f"1+1 är {result}")
+#
+# result = add(12, 21)
+# print(f"12 + 21 är {result}")
+#
+# def view_menu():
+#     print("")
+#     print("** Välj ett alternativ **")
+#     print("1. Visa todo-lista")
+#     print("2. Lägg till ny uppgift")
+#     print("3. Avsluta ")
+#
+# def view_todo_list():
+#     if len(todo_items) == 0:
+#         print("Listan är tom")
+#
+#
+#     else:
+#         for item in todo_items:
+#             print(f"> {item}")
+#
+# def add_todo():
+#     text = input("Vad vill du göra? ")
+#     todo_items.append(text)
+#
+#
+#
+# todo_items = []
+# is_running = True
+#
+# while is_running:
+#     view_menu()
+#     choice = input("> ")
+#
+#     if choice == "1":
+#         view_todo_list()
+#     elif choice == "2":
+#          add_todo()
+#     elif choice == "3":
+#         is_running = False
+
+# #1a
+# #antingen kommer den printa inget eller "hej test"
+# def foo(x):
+#     print("test")
+# foo("tjo")
+# # Fel men jag förstår, foo("hej" är bara vilseledande. def foo() kan innehålla vad som helst inom parentesen, men när den kallas kommer den alltid print "test"¨'
+#
+# #1b
+# # Den kommer printa 3 och fem eftersom funktionen ej blir kallad i printen
+# def fun1(x,y):
+#     return x*y
+# print(fun1(3,4))
+# #Så som jag skrev den nu kallar på funktionen så den funkar.
+#
+# #1c
+# def fun1(x,y):
+#     return x*y
+# print(fun1(3,4))
+# # Ja så 1c var så som jag skrev om 1b.
+
+# #1d
+# def fun2(i):
+#     return 5 * i
+# x = 2
+# y = 3
+# a = fun2(fun2(x) + fun2(y))
+# print(a)
+# #svar blir nog 100?
+# #aa 5 *25 är ju 125 så aa jag hade rätt men inte på matten..
+
+# #1e
+# a = 5
+# def fun3(a):
+#     a += 1
+#
+# a+= 2
+# print(a)
+# # Funktionen blir ej kallad, så a = 5 men plussas med 2. Printen blir då 7
+
+# #1f
+# def foo(i):
+#     return 2*i*i
+# def goo (x,y):
+#     return x(y)
+# a = goo(foo , 3)
+# print(a)
+# # Okej så när a printas så körs goo vilket är bara ska visa x och y men foo körs där inne, och foo tar y som 3 vilket då blir 2*3*3 vilket blir 18 och endast ett x värde.
+
+#1g
+def is_number(x):
+    if isinstance (x,int) or isinstance (x,float):
+        return True
+    return False
+
+print(is_number("hej"))
+print(is_number(42))
+# is instance innehåller x, och en int så returnar true, om den innehåller x och en float så blir det false
+# Min första tanke är att den den andra Return True är onödigt och kan göras om till False direkt.
+# Vi kan korta ner den till en rad genom att ta "OR för nästa elif istället.
+
+#1h
