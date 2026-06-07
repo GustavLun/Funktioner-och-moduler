@@ -9,7 +9,7 @@
 # def view_menu():
 #     print("")
 #     print("** Välj ett alternativ **")
-#     print("1. Visa todo-lista")
+#     print("1. Visa "todo-lista")
 #     print("2. Lägg till ny uppgift")
 #     print("3. Avsluta ")
 #
@@ -90,16 +90,51 @@
 # print(a)
 # # Okej så när a printas så körs goo vilket är bara ska visa x och y men foo körs där inne, och foo tar y som 3 vilket då blir 2*3*3 vilket blir 18 och endast ett x värde.
 
-#1g
-def is_number(x):
-    if isinstance (x,int) or isinstance (x,float):
-        return True
-    return False
+# #1g
+# def is_number(x):
+#     if isinstance (x,int) or isinstance (x,float):
+#         return True
+#     return False
+#
+# print(is_number("hej"))
+# print(is_number(42))
+# # is instance innehåller x, och en int så returnar true, om den innehåller x och en float så blir det false
+# # Min första tanke är att den den andra Return True är onödigt och kan göras om till False direkt.
+# # Vi kan korta ner den till en rad genom att ta "OR för nästa elif istället.
 
-print(is_number("hej"))
-print(is_number(42))
-# is instance innehåller x, och en int så returnar true, om den innehåller x och en float så blir det false
-# Min första tanke är att den den andra Return True är onödigt och kan göras om till False direkt.
-# Vi kan korta ner den till en rad genom att ta "OR för nästa elif istället.
+# #1h
+# def average_words (strings):
+#     found = []
+#     for item in strings:
+#         if 4 < len(item)<8:
+#             found.append(item)
+#     return found
+#
+# print (average_words(["sup", "how is", "it", "going", "on", "programs", "and", "coding"]))
+#
+# # koden printar inget för vi har ingen variabel eller print som skall visa något. Vi kan antingen sätta en print innan average_words i slutet eller sätta upp en ny variable och sätta tex result = average_words och printa den sen.
 
-#1h
+# #1i
+# # Första tolkning är att den ska hitta minsta nummer, 4 specifika nummer och 100
+#
+#
+def find_min(numbers):
+    if not numbers:
+        print("Inga nummer i listan")
+        return None
+
+    counter = numbers[0] # Detta sätter counter som värdet på första indexet i listan
+
+    for item in numbers[1:]: # Vi väljer sedan att den ska börja på index 2 där den letar efter ett mindre värde
+        if item < counter:# sätter jag då värdet på 10 på index [0] kommer counter direkt vara det värde och sedan leta efter ett mindre värde, hittar den ett mindre värde kommer den att byta till de nya mindre värdet.
+            counter = item
+    print(f"The smallest item in: {counter}")
+    return counter
+
+find_min([10, 3, -4, -11])
+find_min([])
+find_min([100])
+# #Funktionen skall printa de minsta nummret i listan, men just ju skrivs 0 ut i listor som inte ens har 0
+
+
+
