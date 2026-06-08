@@ -137,4 +137,4 @@ find_min([100])
 # #Funktionen skall printa de minsta nummret i listan, men just ju skrivs 0 ut i listor som inte ens har 0
 
 
-
+#push
