@@ -42,6 +42,7 @@
 #     elif choice == "3":
 #         is_running = False
 from random import random
+from shutil import move
 from traceback import print_tb
 
 
@@ -264,21 +265,108 @@ from traceback import print_tb
 # find_tal3()
 
 
-# 4 Pokerhand
+#4.2 Pokerhand
 
-def poker_hand(cards):
-    import random
-    hand = []
-    färger = ["Härter", "klöver" ,"Spader", "Ruter"]
-    värde = random.randint(2, 14)
+# def poker_hand():
+#     import random
+#     hand = []
+#     färger = ["Hjärter", "klöver" ,"Spader", "Ruter"]
+#     värde = random.randint(2, 14)
+#
+#
+#     for i in range (5):
+#         färg = random.choice(färger)
+#         värde = random.randint(2, 14)
+#
+#         kort = [färg , värde]
+#         hand.append(kort)
+#     return hand
+#
+#
+# #
+#
+#
+# # 4.2 Pokerhand
+# def compare_cards(hand):
+#     färg_count = {}
+#     värde_count = {}
+#
+#     for kort in hand:
+#        färg = kort[0]
+#
+#        if färg in färg_count:
+#            färg_count[färg] += 1
+#        else:
+#         färg_count [färg] = 1
+#
+#     for kort in hand:
+#         värde= kort[1]
+#
+#         if värde in värde_count:
+#             värde_count[värde] += 1
+#         else:
+#             värde_count[värde] = 1
+#     for värde, antal in värde_count.items():
+#         if antal==2:
+#             print(f"Par i {värde}")
+#         elif antal==3:
+#             print(f"Triss i {värde}")
+#         elif antal==4:
+#             print(f"Fyrtal i {värde}")
+#
+#
+#     for färg, antal in färg_count.items():
+#         print(f"Du har {antal} st {färg}")
+#
+#
+#
+# # 4.3 Pokerhand
+# hand = poker_hand()
+# compare_cards(hand)
+
+#  5 Turtle graphics
+import turtle as t
+def square(x):
+    sido_längd = x
+    import turtle as t
+    for x in range(4):
+        t.forward(sido_längd)
+        t.left(90)
+
+    return sido_längd
+
+def distance_new_square(distans):
+    import turtle as t
+    t.penup()
+    t.forward(distans)
+    t.pendown()
+
+def rita_squares(sido_längd, distans, count):
+
+    for _ in range (count):
+        square(sido_längd)
+        distance_new_square(distans)
 
 
-    for i in range (5):
-        färg = random.choice(färger)
-        värde = random.randint(2, 14)
 
-        kort = [färg , värde]
-        hand.append(kort)
-    print(hand)
 
-poker_hand([])
+rita_squares(50,100,2,)
+
+def draw_circle(steps,length, angle):
+    for _ in range (steps):
+        t.forward(length)
+        t.left(angle)
+
+draw_circle(20,10,20)
+
+# Lyft pennan för att flytta utan att rita
+# t.penup()
+# t.forward(200)
+# t.pendown()
+# t.dot(10, "red")
+# t.color("blue")
+# t.forward(50)
+
+# Låt fönstret stanna kvar tills användaren stänger det
+
+
