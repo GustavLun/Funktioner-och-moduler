@@ -51,4 +51,3 @@ def list_enhancer (lista):
         for i in range(len(lista)):
             print(f"{i+1}. {lista[i]}")
 
-#push
